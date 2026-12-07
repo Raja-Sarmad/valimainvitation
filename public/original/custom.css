@@ -1,0 +1,162 @@
+/* form helper intentionally unused locally */
+
+/* Mobile: keep invite names centered + tighten vertical gaps */
+@media screen and (max-width: 479px) {
+  #rec2684632503 .tn-elem[data-elem-id="1782990570479000010"],
+  #rec2684632503 .tn-elem[data-elem-id="1782990372985000002"] {
+    left: calc((100% - 300px) / 2) !important;
+    width: 300px !important;
+    max-width: 300px !important;
+    height: auto !important;
+    text-align: center !important;
+  }
+
+  #rec2684632503 .tn-elem[data-elem-id="1782990570479000010"] {
+    top: 292px !important;
+  }
+
+  #rec2684632503 .tn-elem[data-elem-id="1782990372985000002"] {
+    top: 428px !important;
+  }
+
+  #rec2684632503 .tn-elem[data-elem-id="1782990570479000010"] .tn-atom,
+  #rec2684632503 .tn-elem[data-elem-id="1782990372985000002"] .tn-atom {
+    display: block !important;
+    width: 100% !important;
+    text-align: center !important;
+    white-space: normal !important;
+    font-size: 34px !important;
+    line-height: 1.15 !important;
+    padding: 0 !important;
+  }
+
+  /* Gold dividers — tuck under each name */
+  #rec2684632503 .tn-elem[data-elem-id="1783284760500"] {
+    top: 333px !important;
+    left: calc((100% - 110px) / 2) !important;
+  }
+
+  #rec2684632503 .tn-elem[data-elem-id="1783284784850000001"] {
+    top: 470px !important;
+    left: calc((100% - 110px) / 2) !important;
+  }
+
+  /* With */
+  #rec2684632503 .tn-elem[data-elem-id="1782990549039000006"] {
+    top: 396px !important;
+    left: calc((100% - 80px) / 2) !important;
+    width: 80px !important;
+    height: auto !important;
+    text-align: center !important;
+  }
+
+  #rec2684632503 .tn-elem[data-elem-id="1782990549039000006"] .tn-atom {
+    display: block !important;
+    width: 100% !important;
+    text-align: center !important;
+    font-size: 26px !important;
+    line-height: 1.1 !important;
+  }
+
+  /* DAUGHTER OF / SON OF — tight under names */
+  #rec2684632503 .tn-elem[data-elem-id="1782990570479000009"] {
+    top: 356px !important;
+    left: calc((100% - 320px) / 2) !important;
+    width: 320px !important;
+    text-align: center !important;
+  }
+
+  #rec2684632503 .tn-elem[data-elem-id="1782990435802000004"] {
+    top: 494px !important;
+    left: calc((100% - 320px) / 2) !important;
+    width: 320px !important;
+    text-align: center !important;
+  }
+
+  /* Parents — tight under daughter/son of */
+  #rec2684632503 .tn-elem[data-elem-id="1782990570479000008"] {
+    top: 374px !important;
+    left: calc((100% - 320px) / 2) !important;
+    width: 320px !important;
+    text-align: center !important;
+  }
+
+  #rec2684632503 .tn-elem[data-elem-id="1782990453976000005"] {
+    top: 512px !important;
+    left: calc((100% - 320px) / 2) !important;
+    width: 320px !important;
+    text-align: center !important;
+  }
+
+  #rec2684632503 .tn-elem[data-elem-id="1782990570479000009"] .tn-atom,
+  #rec2684632503 .tn-elem[data-elem-id="1782990435802000004"] .tn-atom,
+  #rec2684632503 .tn-elem[data-elem-id="1782990570479000008"] .tn-atom,
+  #rec2684632503 .tn-elem[data-elem-id="1782990453976000005"] .tn-atom {
+    display: block !important;
+    width: 100% !important;
+    text-align: center !important;
+  }
+
+  /* Dear Friends block — pull up after tighter name stack */
+  #rec2684632503 .tn-elem[data-elem-id="1782990740288000012"] {
+    top: 548px !important;
+  }
+
+  #rec2684632503 .tn-elem[data-elem-id="1782990616505000011"] {
+    top: 590px !important;
+  }
+
+  /* Gift / Dua section — keep text inside decorative frame */
+  #rec2684633203 {
+    overflow: hidden !important;
+  }
+
+  #rec2684633203 .t396__artboard,
+  #rec2684633203 .t396__carrier,
+  #rec2684633203 .t396__filter {
+    overflow: hidden !important;
+  }
+
+  #rec2684633203 .tn-elem[data-elem-id="1783278053436"] {
+    left: calc((100% - 360px) / 2) !important;
+    width: 360px !important;
+    max-width: 94vw !important;
+  }
+
+  #rec2684633203 .tn-elem[data-elem-id="1782990740288000012"] {
+    left: calc((100% - 280px) / 2) !important;
+    width: 280px !important;
+    top: 120px !important;
+    text-align: center !important;
+  }
+
+  #rec2684633203 .tn-elem[data-elem-id="1782990740288000012"] .tn-atom {
+    display: block !important;
+    width: 100% !important;
+    text-align: center !important;
+    white-space: normal !important;
+    font-size: 34px !important;
+    line-height: 1.15 !important;
+  }
+
+  #rec2684633203 .tn-elem[data-elem-id="1785227556011000002"] {
+    left: calc((100% - 270px) / 2) !important;
+    width: 270px !important;
+    max-width: 270px !important;
+    top: 175px !important;
+    text-align: center !important;
+  }
+
+  #rec2684633203 .tn-elem[data-elem-id="1785227556011000002"] .tn-atom {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    text-align: center !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+    word-break: break-word !important;
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+    box-sizing: border-box !important;
+  }
+}
