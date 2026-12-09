@@ -78,8 +78,8 @@ export const wedding = {
     credit: "Designed with love",
   },
   assets: {
-    envelope: "/assets/envelope-mw-v19.png",
-    envelopeVideo: "/assets/envelope-open-mw-v19.mp4",
+    envelope: "/assets/envelope-ha-final.png",
+    envelopeVideo: "/assets/envelope-open-ha.mp4",
     bgVideo: "/assets/bg-video.mp4",
     bgMusic: "/assets/bg-music.mp3",
     welcomeNames: "/assets/welcome-names.png",
